@@ -100,7 +100,7 @@ export default function GreenhouseSimulation() {
       nextLines.push({
         id: `mesh-path-${zone.id}`,
         d,
-        stroke: isUrgent ? "#1B5E20" : "#66BB6A",
+        stroke: isUrgent ? "#1B5E20" : "#68c46c",
         strokeWidth: isUrgent ? 2.6 : 2,
         dur: `${1.4 + (zone.id % 4) * 0.25}s`,
       });

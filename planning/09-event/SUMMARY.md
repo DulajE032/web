@@ -1,1 +1,1 @@
-Added the TECHNO 2026 article with the supplied photograph. The caption and alt text describe the actual laptop and greenhouse display. AgroZonexLk is identified as the team and GreenNode as the project.
+Added the TECHNO 2026 showcase with the supplied photograph directly after the hero and linked it from the navigation. The caption and alt text describe the actual laptop and greenhouse display. AgroZonexLk is identified as the team and AgroNode as the project.
