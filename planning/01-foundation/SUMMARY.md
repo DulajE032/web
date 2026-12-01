@@ -1,0 +1,1 @@
+Created the Next.js App Router project configuration in `website/` with npm, TypeScript, Tailwind and static export. Copied both supplied logos and the exhibition photo into `public/images/`. Production verification is recorded in task 12.

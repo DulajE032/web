@@ -1,0 +1,1 @@
+Added sensor node, central hub and router descriptions with their distinct network roles. Quantitative ROI figures await measured evidence.

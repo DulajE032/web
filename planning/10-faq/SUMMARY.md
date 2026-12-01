@@ -1,0 +1,1 @@
+Added four native keyboard-accessible disclosure panels covering connectivity, compatibility, phones and zone sizing. Kit-specific answers route to the team.

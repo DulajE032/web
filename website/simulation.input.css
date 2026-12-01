@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: Poppins;
+  src: url('./simulation-fonts/poppins-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Poppins;
+  src: url('./simulation-fonts/poppins-latin-700-normal.woff2') format('woff2');
+  font-weight: 600 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Sans Sinhala';
+  src: url('./simulation-fonts/noto-sans-sinhala-sinhala-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Sans Sinhala';
+  src: url('./simulation-fonts/noto-sans-sinhala-sinhala-700-normal.woff2') format('woff2');
+  font-weight: 600 900;
+  font-display: swap;
+}

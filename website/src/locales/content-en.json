@@ -1,0 +1,97 @@
+{
+  "problemSolution": {
+    "title": "From Agricultural Challenges to Intelligent Solutions",
+    "intro": "Traditional agriculture faces significant challenges, including labor-intensive monitoring, manual equipment control, excessive energy consumption, inefficient resource management, limited access to real-time information and unpredictable environmental conditions.",
+    "mission": "At AgroZonexLk, we aim to overcome these challenges by integrating artificial intelligence, IoT technology, intelligent automation and data-driven agricultural solutions. Our platform is designed to enable growers to remotely monitor environmental conditions, control fans, water pumps and other actuators, visualize real-time and historical data, and receive timely alerts from anywhere. Our mission is to reduce unnecessary manual labor, optimize energy and water consumption, improve operational efficiency and support sustainable agriculture.",
+    "problemLabel": "The Problem",
+    "solutionLabel": "Our Solution",
+    "slogan": "Smarter Technology. Efficient Resources. Sustainable Tomorrow.",
+    "items": [
+      {
+        "title": "Intelligent Automation",
+        "problem": "Starting fans and pumps by hand takes time. A fixed watering or ventilation schedule can use water and electricity even when conditions are right.",
+        "body": "Use soil moisture to guide watering and temperature or humidity thresholds to run fans when a zone needs ventilation."
+      },
+      {
+        "title": "Smart Monitoring and Visualization",
+        "problem": "Traditional monitoring methods provide limited visibility into environmental conditions, equipment performance and resource consumption.",
+        "body": "Real-time IoT sensor monitoring, interactive dashboards, historical charts and data visualization provide meaningful insights for better decision-making."
+      },
+      {
+        "title": "Remote Control and Real-Time Alerts",
+        "problem": "Growers must be physically present to monitor equipment, identify environmental changes and respond to unexpected problems.",
+        "body": "Monitor growing environments, remotely control connected equipment and receive real-time alerts and notifications from anywhere with an internet connection."
+      }
+    ]
+  },
+  "coreCapabilities": {
+    "title": "Powerful Technology for Smarter Agriculture",
+    "intro": "Explore the capabilities planned for AgroZonexLk, from controlling ventilation to checking soil moisture from home.",
+    "slogan": "Automate Smarter. Monitor Anywhere. Grow Sustainably.",
+    "items": [
+      {
+        "title": "Automated Fan Control",
+        "body": "Set temperature and humidity limits so fans can run when a zone needs ventilation."
+      },
+      {
+        "title": "Smart Irrigation",
+        "body": "Use soil moisture readings to decide when to water each zone."
+      },
+      {
+        "title": "Intelligent Actuator Control",
+        "body": "Set rules for supported pumps, valves and fans, or operate them from the dashboard."
+      },
+      {
+        "title": "Energy Optimization",
+        "body": "Match equipment run times to the conditions in your greenhouse."
+      },
+      {
+        "title": "Advanced Data Visualization",
+        "body": "Compare current readings with past trends in dashboard charts."
+      },
+      {
+        "title": "Real-Time Environmental Monitoring",
+        "body": "Follow temperature, humidity and soil moisture across your growing zones."
+      },
+      {
+        "title": "Instant Alerts and Notifications",
+        "body": "Choose which changes need attention and receive alerts when readings cross those limits."
+      },
+      {
+        "title": "Anywhere Access and Remote Management",
+        "body": "Check connected equipment and adjust settings from a phone, tablet or computer with internet access."
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "intro": "Manage your growing environment in six simple steps.",
+    "slogan": "Less Manual Work. More Control. Better Growing.",
+    "items": [
+      {
+        "title": "Set Up Your System",
+        "body": "Install AgroZonexLk in your greenhouse or growing environment and connect your supported agricultural equipment."
+      },
+      {
+        "title": "Connect and Access",
+        "body": "Access your AgroZonexLk dashboard using your smartphone, tablet or computer."
+      },
+      {
+        "title": "Set Your Growing Preferences",
+        "body": "Set suitable temperature, humidity, soil moisture levels and equipment operating preferences according to your crop requirements."
+      },
+      {
+        "title": "Automate Your Daily Tasks",
+        "body": "Allow AgroZonexLk to automatically manage fans, water pumps and other connected equipment. Reduce unnecessary manual work, energy consumption and water waste."
+      },
+      {
+        "title": "Monitor and Control from Anywhere",
+        "body": "View real-time growing conditions, explore historical data through simple charts and remotely control your connected equipment from anywhere with an internet connection."
+      },
+      {
+        "title": "Receive Alerts and Stay Informed",
+        "body": "Receive important alerts and notifications wherever you are. Stay informed about environmental changes and respond quickly when your crops need attention."
+      }
+    ]
+  }
+}

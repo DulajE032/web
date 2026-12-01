@@ -1,0 +1,11 @@
+{
+  "demo": "Demonstration readings",
+  "node": "Zone 4 · Sensor node",
+  "moisture": "Soil moisture",
+  "hub": "Central hub",
+  "zones": "10 of 10 zones connected",
+  "hint": "Drag to rotate",
+  "left": "Rotate model left",
+  "right": "Rotate model right",
+  "description": "A wireless soil sensor sends readings from the greenhouse to the central hub."
+}

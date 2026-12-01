@@ -1,0 +1,1 @@
+Added sticky site navigation with four section links, a demo CTA, language switch, skip link and a collapsible mobile menu.

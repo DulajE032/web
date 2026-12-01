@@ -1,0 +1,1 @@
+Paired the supplied interactive hardware model with bilingual introductory copy and direct links to the simulator and enquiry. See MODEL.md for rendering and fallback details.

@@ -1,0 +1,1 @@
+Rendered three problem/solution comparisons with translated problem and solution labels, mission and slogan. See CONTENT.md for copy verification.

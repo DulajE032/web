@@ -1,0 +1,1 @@
+Added business email and WhatsApp contacts, partnership copy and validated quote fields. Visitors review and send the email draft in their own mail app or copy the prepared text.

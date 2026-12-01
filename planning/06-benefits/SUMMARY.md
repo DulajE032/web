@@ -1,0 +1,1 @@
+Rendered all eight capabilities using the matching Lucide icons, responsive grid and bilingual descriptions. The introduction describes feature availability.

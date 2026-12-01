@@ -1,0 +1,1 @@
+Added English and Sinhala interface dictionaries and locally packaged Poppins and Noto Sans Sinhala fonts. The page language provider loads Sinhala on demand, updates the document language and remembers the choice. Language and layout verification is recorded in task 12.
