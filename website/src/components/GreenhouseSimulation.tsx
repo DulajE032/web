@@ -322,7 +322,7 @@ export default function GreenhouseSimulation() {
   };
 
   return (
-    <section className="w-full max-w-6xl mx-auto px-3 sm:px-5 py-4 text-[#1B5E20] antialiased selection:bg-[#A5D6A7] selection:text-[#1B5E20]">
+    <section className="w-full max-w-6xl mx-auto px-0 sm:px-5 py-4 text-[#1B5E20] antialiased selection:bg-[#A5D6A7] selection:text-[#1B5E20]">
       {/* Scoped Keyframe Animations for SVG Wi-Fi Lines */}
       <style>{`
         @keyframes gsDashFlowToHub {
@@ -342,12 +342,12 @@ export default function GreenhouseSimulation() {
       `}</style>
 
       {/* Outer Card Container */}
-      <div className="bg-white border-2 border-[#A5D6A7] rounded-3xl p-4 sm:p-6 shadow-sm">
+      <div className="bg-white border-2 border-[#A5D6A7] rounded-3xl p-2 sm:p-6 shadow-sm">
         {/* Top Control Bar */}
         <div className="flex flex-col lg:flex-row items-center justify-between gap-3 pb-4 mb-4 border-b border-[#A5D6A7]/60">
           {/* Segmented Mode Toggle */}
           <div
-            className="inline-flex p-1 rounded-2xl bg-[#E8F5E9] border border-[#A5D6A7] w-full sm:w-auto"
+            className="inline-flex flex-col min-[480px]:flex-row p-1 rounded-2xl bg-[#E8F5E9] border border-[#A5D6A7] w-full sm:w-auto"
             role="group"
             aria-label="Simulation Mode"
           >
@@ -449,7 +449,7 @@ export default function GreenhouseSimulation() {
         {/* Interactive Stage */}
         <div ref={stageRef} className="relative">
           {/* Animated SVG Wi-Fi Lines & Flowing Data Packets */}
-          <svg className="absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible">
+          <svg className="hidden xl:block absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible">
             {mode === "with" &&
               svgLines.map((line) => (
                 <g key={line.id}>
@@ -489,10 +489,10 @@ export default function GreenhouseSimulation() {
             )}
           </svg>
 
-          <div className="flex flex-col md:flex-row items-stretch md:items-center gap-5 md:gap-7">
+          <div className="flex flex-col xl:flex-row items-stretch xl:items-center gap-5 md:gap-7">
             {/* LEFT: 2x5 Greenhouse Floorplan Grid */}
-            <div className="w-full md:flex-1 relative">
-              <div className="flex items-center justify-between mb-2 px-1">
+            <div className="w-full min-w-0 xl:flex-1 relative">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-2 px-1">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-[#1B5E20]">
                   <svg
                     className="w-3.5 h-3.5 text-[#66BB6A]"
@@ -526,7 +526,7 @@ export default function GreenhouseSimulation() {
                 className="relative border-2 border-[#A5D6A7] rounded-2xl p-2.5 sm:p-4"
               >
                 {/* 2 Columns x 5 Rows Grid */}
-                <div className="grid grid-cols-2 gap-2.5 sm:gap-3 relative z-0">
+                <div className="grid grid-cols-1 min-[600px]:grid-cols-2 gap-2.5 sm:gap-3 relative z-0">
                   {zones.map((zone, index) => {
                     let borderClass = "border-[#A5D6A7]";
                     let badgeBg = "bg-[#E8F5E9] text-[#1B5E20]";
@@ -551,7 +551,7 @@ export default function GreenhouseSimulation() {
                     }
 
                     const isLeftCol = index % 2 === 0;
-                    const hubClearance = isLeftCol ? "pr-6 sm:pr-10" : "pl-6 sm:pl-10";
+                    const hubClearance = isLeftCol ? "xl:pr-10" : "xl:pl-10";
 
                     return (
                       <div
@@ -625,7 +625,7 @@ export default function GreenhouseSimulation() {
                 </div>
 
                 {/* CENTRAL HUB (Centered at intersection of 2x5 grid) */}
-                <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 transition-all duration-300">
+                <div className="relative mx-auto mt-3 w-fit xl:absolute xl:m-0 xl:left-1/2 xl:top-1/2 xl:-translate-x-1/2 xl:-translate-y-1/2 z-20 transition-all duration-300">
                   {mode === "with" && (
                     <div className="absolute inset-0 rounded-2xl bg-[#66BB6A] animate-ping opacity-25" />
                   )}
@@ -694,7 +694,7 @@ export default function GreenhouseSimulation() {
             </div>
 
             {/* RIGHT SIDE: Wi-Fi Router + Live Metrics Card */}
-            <div className="w-full md:w-56 shrink-0 flex flex-col gap-3.5">
+            <div className="w-full xl:w-56 shrink-0 flex flex-col gap-3.5">
               {/* External Wi-Fi Router */}
               <div
                 ref={routerCardRef}
