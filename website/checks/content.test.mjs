@@ -37,3 +37,17 @@ test('TECHNO 2026 showcase uses AgroNode in both languages',()=>{
     }
   }
 });
+test('English and Sinhala routes render with their own initial locale and document language',()=>{
+  for(const [route,layout,language] of [['(english)/page.tsx','(english)/layout.tsx','en'],['(sinhala)/si/page.tsx','(sinhala)/layout.tsx','si']]){
+    const page=readFileSync(new URL('../src/app/'+route,import.meta.url),'utf8');
+    const root=readFileSync(new URL('../src/app/'+layout,import.meta.url),'utf8');
+    assert.match(page,new RegExp(`<Language locale="${language}">`));
+    assert.match(root,new RegExp(`<html lang="${language}">`));
+  }
+  const provider=readFileSync(new URL('../src/components/Language.tsx',import.meta.url),'utf8');
+  assert.match(provider,/lng:locale/);
+  assert.doesNotMatch(provider,/localStorage/);
+});
+test('language switch navigates to the matching localized route',()=>{
+  assert.match(page,/href=\{si\s*\?\s*'\/'\s*:\s*'\/si'\}/);
+});

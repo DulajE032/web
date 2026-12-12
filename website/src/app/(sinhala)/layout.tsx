@@ -4,7 +4,7 @@ import '@fontsource/poppins/latin-600.css';
 import '@fontsource/poppins/latin-700.css';
 import '@fontsource/noto-sans-sinhala/sinhala-400.css';
 import '@fontsource/noto-sans-sinhala/sinhala-700.css';
-import './globals.css';
+import '../globals.css';
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   icons: { icon: '/images/site-logo.png' },
   openGraph: { title: 'AgroZonexLk | Smart greenhouse automation', images: ['/images/techno-2026.jpg'] }
 };
+
 export default function Layout({children}: Readonly<{children: React.ReactNode}>) {
-  return <html lang="en"><body>{children}</body></html>;
+  return <html lang="si"><body>{children}</body></html>;
 }

@@ -4,7 +4,6 @@ import Image from 'next/image';
 import dynamic from 'next/dynamic';
 import { useTranslation } from 'react-i18next';
 import { Activity, BellRing, ChartNoAxesCombined, SlidersHorizontal, Settings, Zap, Smartphone, Fan, Droplets, Router, Radio, Cpu, Gauge, PanelTop, Menu, X } from 'lucide-react';
-import { selectLanguage } from './Language';
 import Contact from './Contact';
 import GreenhouseSimulation from './GreenhouseSimulation';
 
@@ -16,14 +15,13 @@ type Item={title:string;body:string;problem?:string};
 export default function BusinessPage(){
   const {t,i18n}=useTranslation();
   const [menu,showMenu]=useState(false);
-  const [switching,setSwitching]=useState(false);
   const si=i18n.language==='si';
   const items=(key:string)=>t(key+'.items',{returnObjects:true}) as Item[];
 
   return <><a className="skip" href="#main">{t('skip')}</a><header><div className="wrap bar">
     <a className="brand" href="#main"><Image src="/images/site-logo.png" alt="" width={50} height={50}/>AgroZonexLk</a>
     <nav id="site-nav" className={menu?'opened':''}>{nav.map(([key,id])=><a key={id} onClick={()=>showMenu(false)} href={'#'+id}>{t(key)}</a>)}</nav>
-    <button className="language" aria-label={t('lang')+' · '+(si?'English':'සිංහල')} disabled={switching} onClick={async()=>{setSwitching(true);try{await selectLanguage(i18n,si?'en':'si')}finally{setSwitching(false)}}}>{si?'English':'සිංහල'}</button>
+    <a className="language" aria-label={t('lang')+' · '+(si?'English':'සිංහල')} href={si?'/':'/si'}>{si?'English':'සිංහල'}</a>
     <a className="primary navcta" href="#contact">{t('demo')}</a><button className="hamb" aria-label={t('menu')} aria-expanded={menu} aria-controls="site-nav" onClick={()=>showMenu(!menu)}>{menu?<X/>:<Menu/>}</button></div></header>
     <main id="main"><section className="wrap hero"><div><h1>{t('heroTitle')}</h1><p>{t('heroIntro')}</p><div className="actions"><a className="primary" href="#contact">{t('start')}</a><a className="secondary" href="#simulation">{t('see')}</a></div></div><div className="scene" aria-label={t('model')}><Hardware3D/></div></section>
     <section className="band wrap split event" id="showcases"><figure><Image src="/images/techno-2026.jpg" width={800} height={600} alt={t('alt')}/><figcaption>{t('caption')}</figcaption></figure><div><h2>{t('event')}</h2><p>{t('eventBody')}</p></div></section>
