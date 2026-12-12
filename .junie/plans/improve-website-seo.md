@@ -70,13 +70,13 @@ The site statically renders English at `/` and Sinhala at `/si`, with language s
 - Adapt `website/src/components/Language.tsx` and `website/src/components/BusinessPage.tsx` so each route receives its language before initial rendering and the language switch navigates to the corresponding URL.
 - Ensure each route’s generated document has the correct `lang` attribute; reuse the current locale JSON and page content.
 
-### * Step 2: Add localized metadata and crawl discovery files
+### ✓ Step 2: Add localized metadata and crawl discovery files
 Both language pages expose accurate metadata and the static site publishes a sitemap and robots file for its production domain.
 - Update metadata currently defined in `website/src/app/layout.tsx` and add route-specific localized titles, descriptions, canonical URLs, and reciprocal `hreflang` alternates.
 - Add Next.js App Router metadata routes for sitemap and robots, compatible with `output: 'export'` in `website/next.config.mjs`.
 - Use a single confirmed production base URL for all absolute SEO URLs; do not invent a domain.
 
-###   Step 3: Improve search-focused content and validate the exported site
+### ✓ Step 3: Improve search-focused content and validate the exported site
 The site’s crawlable copy accurately reflects the product and passes static SEO and regression checks.
 - Refine the English and Sinhala text in `website/src/locales/en.json`, `si.json`, `content-en.json`, and `content-si.json` around real product capabilities, customer questions, service area, and contact details.
 - Add distinct product or installation pages only when there is enough original, validated information to make them genuinely useful; avoid thin or duplicated landing pages.

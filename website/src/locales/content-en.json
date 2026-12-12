@@ -2,7 +2,7 @@
   "problemSolution": {
     "title": "From Agricultural Challenges to Intelligent Solutions",
     "intro": "Traditional agriculture faces significant challenges, including labor-intensive monitoring, manual equipment control, excessive energy consumption, inefficient resource management, limited access to real-time information and unpredictable environmental conditions.",
-    "mission": "At AgroZonexLk, we aim to overcome these challenges by integrating artificial intelligence, IoT technology, intelligent automation and data-driven agricultural solutions. Our platform is designed to enable growers to remotely monitor environmental conditions, control fans, water pumps and other actuators, visualize real-time and historical data, and receive timely alerts from anywhere. Our mission is to reduce unnecessary manual labor, optimize energy and water consumption, improve operational efficiency and support sustainable agriculture.",
+    "mission": "AgroZonexLk is developing a greenhouse monitoring and automation system based on wireless sensor nodes and a central hub. The project is intended to help growers review conditions across growing zones and coordinate supported equipment from one place. Contact the team to confirm current availability and equipment compatibility.",
     "problemLabel": "The Problem",
     "solutionLabel": "Our Solution",
     "slogan": "Smarter Technology. Efficient Resources. Sustainable Tomorrow.",
@@ -26,7 +26,7 @@
   },
   "coreCapabilities": {
     "title": "Powerful Technology for Smarter Agriculture",
-    "intro": "Explore the capabilities planned for AgroZonexLk, from controlling ventilation to checking soil moisture from home.",
+    "intro": "The following capabilities are planned for AgroZonexLk. Contact our team to confirm current availability and compatibility with your equipment.",
     "slogan": "Automate Smarter. Monitor Anywhere. Grow Sustainably.",
     "items": [
       {
@@ -65,7 +65,7 @@
   },
   "howItWorks": {
     "title": "How It Works",
-    "intro": "Manage your growing environment in six simple steps.",
+    "intro": "This six-step overview describes the planned workflow for monitoring greenhouse conditions and coordinating supported equipment.",
     "slogan": "Less Manual Work. More Control. Better Growing.",
     "items": [
       {
